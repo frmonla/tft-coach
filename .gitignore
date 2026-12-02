@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+data_cache/
+debug_crops/
+*.png
+*.jpg
+*.mp3
+*.wav
+.pytest_cache/
